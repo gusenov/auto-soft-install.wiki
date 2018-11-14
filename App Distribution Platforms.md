@@ -13,6 +13,7 @@
 | Opera Software | [Opera add-ons](https://addons.opera.com/)                               | Extensions<br>Wallpapers                                                                                                                           |
 | VK             | [VK Apps](https://vk.com/dev/vk_apps_docs)                               | Mobile services (embedded apps)                                                                                                                    |
 | Facebook       | [Platform](https://en.wikipedia.org/wiki/Facebook_Platform)              | [Facebook apps](https://developers.facebook.com/docs/apps)                                                                                         |
+| Google         | [G Suite Marketplace](https://gsuite.google.com/marketplace/)            | Web apps that work with Google Apps (Gmail, Google Docs, Google Sites, Google Calendar, Google Contacts, etc.) and with third party software.      |
 
 
 See also:
