@@ -60,6 +60,8 @@
 
 ## Utilities
 
+- [Process Explorer](https://docs.microsoft.com/en-us/sysinternals/downloads/process-explorer)
+- [Process Hacker](https://processhacker.sourceforge.io/downloads.php)
 - [Detect It Easy (DIE)](http://ntinfo.biz/)
 
 ### Unix
