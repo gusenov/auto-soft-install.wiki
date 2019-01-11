@@ -16,6 +16,10 @@
 - [XnView](https://www.xnview.com/en/xnview/#downloads)
 - [Adobe Acrobat Reader DC](http://get.adobe.com/reader/enterprise/)
 
+## Screenshots
+
+- [LICEcap](https://www.cockos.com/licecap/)
+
 ## Text Editors
 
 - [Notepad++](https://notepad-plus-plus.org/download/)
