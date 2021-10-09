@@ -20,8 +20,8 @@
 | Amazon              | [Amazon Appstore](https://www.amazon.com/gp/mas/get/amazonapp)                   | Android apps                                                                                                                                       |
 | Samsung Electronics | [Samsung Galaxy Store](https://www.samsung.com/global/galaxy/apps/galaxy-store/) | Android apps                                                                                                                                       |
 | Flatpak             | [Flathub](https://flathub.org/)                                                  | Apps On Linux                                                                                                                                      |
+| HUAWEI              | [AppGallery](https://appgallery.huawei.com/)                                     | Android apps                                                                                                                                       |
 
 See also:
 
 - [List of mobile app distribution platforms - Wikipedia](https://en.wikipedia.org/wiki/List_of_mobile_app_distribution_platforms)
-
