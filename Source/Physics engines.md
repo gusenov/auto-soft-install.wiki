@@ -1,0 +1,3 @@
+- [dimforge/rapier: 2D and 3D physics engines focused on performance.](https://github.com/dimforge/rapier)
+- [NVIDIAGameWorks/PhysX-3.4: NVIDIA PhysX SDK 3.4](https://github.com/NVIDIAGameWorks/PhysX-3.4)
+- [NVIDIAGameWorks/PhysX: NVIDIA PhysX SDK](https://github.com/NVIDIAGameWorks/PhysX)
