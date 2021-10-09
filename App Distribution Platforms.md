@@ -19,6 +19,7 @@
 | Google              | [G Suite Marketplace](https://gsuite.google.com/marketplace/)                    | Web apps that work with Google Apps (Gmail, Google Docs, Google Sites, Google Calendar, Google Contacts, etc.) and with third party software.      |
 | Amazon              | [Amazon Appstore](https://www.amazon.com/gp/mas/get/amazonapp)                   | Android apps                                                                                                                                       |
 | Samsung Electronics | [Samsung Galaxy Store](https://www.samsung.com/global/galaxy/apps/galaxy-store/) | Android apps                                                                                                                                       |
+| Flatpak             | [Flathub](https://flathub.org/)                                                  | Apps On Linux                                                                                                                                      |
 
 See also:
 
