@@ -1,0 +1,3 @@
+- [opentoonz/opentoonz: OpenToonz - An open-source full-featured 2D animation creation software](https://github.com/opentoonz/opentoonz)
+- [guillaumeblanc/ozz-animation: Open source c++ skeletal animation library and toolset](https://github.com/guillaumeblanc/ozz-animation)
+- [horde3d/Horde3D: Horde3D is a small 3D rendering and animation engine. It is written in an effort to create an engine being as lightweight and conceptually clean as possible.](https://github.com/horde3d/Horde3D)
