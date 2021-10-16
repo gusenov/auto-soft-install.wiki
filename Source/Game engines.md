@@ -12,6 +12,7 @@
 - [enginmanap/limonEngine: 3D FPS game engine with full dynamic lighting and shadows](https://github.com/enginmanap/limonEngine)
 - [Isetta-Team/Isetta-Engine: Novice-built game engine from the ground up (with blogs!)](https://github.com/Isetta-Team/Isetta-Engine)
 - [gamekit-developers/gamekit: See http://gamekit.org or http://gamekit.googlecode.com A basic cross-platform 3D game engine around Lua, Bullet, .blend files, Ogre or Irrlicht.](https://github.com/gamekit-developers/gamekit)
+- [Cat Mother](http://catmother.sourceforge.net/)
 
 ## ECS
 
