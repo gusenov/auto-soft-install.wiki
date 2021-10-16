@@ -1,0 +1,2 @@
+- [ianstormtaylor/slate: A completely customizable framework for building rich text editors. (Currently in beta.)](https://github.com/ianstormtaylor/slate)
+- [microsoft/monaco-editor: A browser based code editor](https://github.com/microsoft/monaco-editor)
