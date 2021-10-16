@@ -6,6 +6,7 @@
 - [godotengine/godot: Godot Engine – Multi-platform 2D and 3D game engine](https://github.com/godotengine/godot)
 - [urho3d/Urho3D: Cross-platform 2D and 3D game engine](https://github.com/urho3d/Urho3D)
 - [panda3d: Powerful, mature open-source cross-platform game engine for Python and C++, developed by Disney and CMU](https://github.com/panda3d/panda3d)
+- [coronalabs/corona: Solar2D Game Engine main repository (ex Corona SDK)](https://github.com/coronalabs/corona)
 - [GarageGames/Torque3D: MIT Licensed Open Source version of Torque 3D from GarageGames](https://github.com/GarageGames/Torque3D)
 - [LumixEngine: 3D C++ Game Engine - yet another open source game engine](https://github.com/nem0/LumixEngine)
 - [enginmanap/limonEngine: 3D FPS game engine with full dynamic lighting and shadows](https://github.com/enginmanap/limonEngine)
