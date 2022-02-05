@@ -64,6 +64,12 @@ See also:
 | Godot               | [Godot Asset Library](https://godotengine.org/asset-library)                     | Repository of user-submitted Godot addons, scripts, tools, and other resources, collectively referred to as assets                                 |
 | Roblox Corporation  | [Developer Marketplace](https://developer.roblox.com/en-us/articles/developer-marketplace) | Models, images, meshes, plugins, audio, and videos                                                                                       |
 
+# Games
+
+| Vendor              | Platform                                                                         | Items                                                                                                                                              |
+| ------------------- | -------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Yandex              | [Yandex.Games](https://yandex.ru/dev/games/doc/dg/concepts/about.html)           | [Free games online](https://yandex.com/games/)                                                                                                     |
+
 # Cloud
 
 | Vendor              | Platform                                                                         | Items                                                                                                                                              |
