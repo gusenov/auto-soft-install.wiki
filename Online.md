@@ -1,5 +1,10 @@
+# Time
+
+- [Хрономер](http://hronomer.ru/) - определение хронометража печатного текста
+
 # Text
 
+- [Text Compare! - An online diff tool that can find the difference between two text files](https://text-compare.com/)
 - Text Mechanic
    - [Sort Text Lines](http://textmechanic.com/text-tools/basic-text-tools/sort-text-lines/)
 - [String Length Calculator](https://string-functions.com/length.aspx)
@@ -12,8 +17,11 @@
 # JSON
 
 - [JSON Crack - Seamlessly visualize your JSON data instantly into graphs](https://jsoncrack.com/)
-- [JSON Editor Online](http://jsoneditoronline.org/)
-- [JSON Viewer, Editor, Formatter](https://www.cleancss.com/json-editor/)
+- [jq play](https://jqplay.org/)
+- JSON Editor
+   - [jsoneditoronline.org](http://jsoneditoronline.org/)
+   - [cleancss.com/json-editor](https://www.cleancss.com/json-editor/)
+   - [jsonformatter.org/json-editor](https://jsonformatter.org/json-editor)
 
 # Regular Expressions
 
@@ -31,6 +39,7 @@
 - [SQL Fiddle](http://sqlfiddle.com/)
 - [Sencha Fiddle](https://fiddle.sencha.com)
 - [DHTMLX Designer 5](https://dhtmlx.com/docs/products/visualDesigner/live/)
+- [Tree-sitter / Syntax Tree Playground](https://tree-sitter.github.io/tree-sitter/playground)
 
 # Networking
 
@@ -78,7 +87,43 @@
 - [ShareLaTeX, Online LaTeX Editor](https://ru.sharelatex.com/)
 - [Papeeria: online LaTeX editor](https://papeeria.com/)
 
+# Diagram
+
+- [Railroad Diagram Generator](https://www.bottlecaps.de/rr/ui) - tool for creating [syntax diagrams](https://en.wikipedia.org/wiki/Syntax_diagram), also known as railroad diagrams, from [context-free grammars](http://en.wikipedia.org/wiki/Context-free_grammar) specified in [EBNF](http://en.wikipedia.org/wiki/EBNF)
+- [ASCIIFlow](https://asciiflow.com/#/) - web based application for drawing ASCII diagrams
+   - [GitHub](https://github.com/lewish/asciiflow)
+
 # Data
 
 - [Fake Person Generator](https://www.fakepersongenerator.com/)
 - [Random Username Generator](https://jimpix.co.uk/words/random-username-generator.asp)
+
+# Graphics
+
+- [TextureGenerator-Online](http://cpetry.github.io/TextureGenerator-Online/)
+   - [GitHub](https://github.com/cpetry/TextureGenerator-Online/)
+
+## SVG
+
+- [Paths](https://jxnblk.github.io/paths/) - build and edit SVGs in the browser
+   - [GitHub](https://github.com/jxnblk/paths)
+- [Method Draw Vector Editor](https://editor.method.ac/) - SVG Editor
+   - [GitHub](https://github.com/methodofaction/Method-Draw)
+
+## 3D
+
+- [Shadertoy BETA](https://www.shadertoy.com/)
+- [three.js editor](https://threejs.org/editor/)
+- [NormalMap-Online](https://cpetry.github.io/NormalMap-Online/) - lets you create normal maps from height maps
+- [glTF Viewer](https://gltf-viewer.donmccurdy.com/) - drag-and-drop preview for glTF 2.0 models in WebGL using three.js
+   - [GitHub](https://github.com/donmccurdy/three-gltf-viewer)
+
+## Color
+
+- [Picular](https://picular.co/) - color of anything
+- [Colorize](https://alexbeals.com/projects/colorize/) - turns any word or phrase into a hex color
+- [Cymbolism - Words & Colors](http://cymbolism.com/) - tool that attempts to quantify the association between colors and words
+
+# Charts
+
+- [amCharts / Online Chart Maker](http://mini.live.amcharts.com/)
