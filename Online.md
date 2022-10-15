@@ -1,6 +1,7 @@
 # Time
 
 - [Хрономер](http://hronomer.ru/) - определение хронометража печатного текста
+- [Точное московское время](https://time100.ru/)
 
 # Text
 
@@ -8,6 +9,18 @@
 - Text Mechanic
    - [Sort Text Lines](http://textmechanic.com/text-tools/basic-text-tools/sort-text-lines/)
 - [String Length Calculator](https://string-functions.com/length.aspx)
+- [Uppercase or Lowercase Letters Text Tool](https://www.textfixer.com/tools/uppercase-lowercase-text.php)
+
+## Conversion
+
+- [URL Decoder/Encoder](https://meyerweb.com/eric/tools/dencoder/)
+- [Транслит по-русски](https://translit.net/)
+- [Leet Translator](https://www.albinoblacksheep.com/text/leet)
+
+## Storage
+
+- [Pastebin.com - paste tool](https://pastebin.com/)
+- [Hastebin: Send and Save Text or Code Snippets](https://hastebin.com/)
 
 # Unicode
 
@@ -33,6 +46,15 @@
 
 - [AST explorer](https://astexplorer.net/)
 - [Compiler Explorer](https://godbolt.org/)
+
+## Syntax highlighting
+
+- [hilite.me - Source code beautifier / syntax highlighter – convert code snippets to HTML](http://hilite.me/)
+   - [GitHub](https://github.com/alexkay/hilite.me)
+
+## Formatting
+
+- [FreeFormatter.com / Online XML Formatter](https://freeformatter.com/xml-formatter.html)
 
 # Playground
 
@@ -72,13 +94,21 @@
 - [GeoGebra Classic](https://www.geogebra.org/classic)
 - [CPM 3D Plotter](https://technology.cpm.org/general/3dgraph/)
 - [Перестановки, размещения и сочетания](https://www.sparksoft.eu/education/formula/)
+- [de Bruijn (deBruijn) sequence (k=2, n=3)](http://www.hakank.org/comb/debruijn.cgi)
+- [Наибольшее и наименьшее значение ф-ции на отрезке](http://mathonline.um-razum.ru/proizvodnaja-issledovanie-funkcij/naibolshee-i-naimenshee-znachenie-funkcii-na-otrezke.html)
 
-# Numbers
+## Numbers
 
+- [Online Big Number Calculator](https://defuse.ca/big-number-calculator.htm)
 - [IEEE-754 Floating Point Converter](https://www.h-schmidt.net/FloatConverter/IEEE754.html)
 - [Online Binary-Decimal Converter](http://www.binaryconvert.com/)
 - [Numbers Converter](https://www.translatorscafe.com/unit-converter/numbers/compact/)
 - [Number converter - hex, octal, binary](http://coderstoolbox.net/number/)
+- [Prime Number Calculator](https://www.onlineconversion.com/prime.htm)
+
+## Area
+
+- [Калькулятор для расчета площади](http://calc.by/math-calculators/area-calculator.html)
 
 # LaTeX
 
@@ -86,6 +116,10 @@
 - [Online LaTeX Equation Editor](https://latex.codecogs.com/eqneditor/editor.php)
 - [ShareLaTeX, Online LaTeX Editor](https://ru.sharelatex.com/)
 - [Papeeria: online LaTeX editor](https://papeeria.com/)
+
+# Fonts
+
+- [Google Fonts](https://fonts.google.com/)
 
 # Diagram
 
@@ -127,3 +161,16 @@
 # Charts
 
 - [amCharts / Online Chart Maker](http://mini.live.amcharts.com/)
+
+# API
+
+- [Online API Testing Tool | Test Your API Online](https://reqbin.com/)
+- [AnyAPI](https://any-api.com/) *Documentation and Test Consoles for Over 1400 Public APIs*
+
+# Markup
+
+- [The W3C Markup Validation Service](https://validator.w3.org/)
+
+# Language
+
+- [Google Ngram Viewer](https://books.google.com/ngrams)
