@@ -126,6 +126,7 @@
 - [Railroad Diagram Generator](https://www.bottlecaps.de/rr/ui) - tool for creating [syntax diagrams](https://en.wikipedia.org/wiki/Syntax_diagram), also known as railroad diagrams, from [context-free grammars](http://en.wikipedia.org/wiki/Context-free_grammar) specified in [EBNF](http://en.wikipedia.org/wiki/EBNF)
 - [ASCIIFlow](https://asciiflow.com/#/) - web based application for drawing ASCII diagrams
    - [GitHub](https://github.com/lewish/asciiflow)
+- [SequenceDiagram.org](https://sequencediagram.org/)  *UML Sequence Diagram Online Tool*
 
 # Data
 
